@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel 48H — ready-made weekend routes</title>
+<meta name="description" content="Ready-made 48-hour itineraries for young travellers: where to eat, what to see, where to go after dark, and how much it costs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#E8FF00;--c:#FBF5EC;--k:#111;--g:#5d5a55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--c);color:var(--k);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:10px;z-index:10;margin:10px 12px}
+.nav{background:var(--c);border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:space-between;padding:10px 22px;max-width:1100px;margin:0 auto}
+.logo{font-weight:800;font-style:italic;font-size:22px;text-decoration:none;line-height:1}
+.logo span{background:var(--y);padding:0 6px;border-radius:6px}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav a{text-decoration:none;font-weight:700;font-size:15px}
+.nav ul a:hover{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:4px}
+.btn{display:inline-block;background:var(--y);color:var(--k);font-weight:800;text-decoration:none;padding:14px 28px;border-radius:999px;border:0;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{padding:8px 18px;font-size:14px}
+.hero{background:linear-gradient(rgba(17,17,17,.55),rgba(17,17,17,.7)),linear-gradient(135deg,#5b6b8c,#c98c5a);color:#fff;margin-top:-70px;padding:150px 0 90px;text-align:center}
+.hero h1{font-size:clamp(36px,7vw,72px);font-weight:800;font-style:italic;line-height:1.05}
+.hero h1 mark{background:var(--y);color:var(--k);padding:0 10px;border-radius:8px}
+.hero p{max-width:620px;margin:22px auto 32px;font-size:18px}
+section{padding:70px 0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;font-style:italic;margin-bottom:10px}
+h2 mark{background:var(--y);padding:0 8px;border-radius:6px}
+.lead{color:var(--g);max-width:640px;margin-bottom:34px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.city{border-radius:22px;color:#fff;min-height:240px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none}
+.city b{font-size:26px}
+.c1{background:linear-gradient(transparent,rgba(0,0,0,.6)),linear-gradient(135deg,#355c7d,#6c9bb5)}
+.c2{background:linear-gradient(transparent,rgba(0,0,0,.6)),linear-gradient(135deg,#2a7f62,#9bc53d)}
+.c3{background:linear-gradient(transparent,rgba(0,0,0,.6)),linear-gradient(135deg,#8c3b3b,#e08e45)}
+.card{background:#fff;border-radius:22px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tag{display:inline-block;background:var(--y);font-size:12px;font-weight:800;padding:3px 12px;border-radius:999px;margin-bottom:12px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--g);font-size:15px}
+.dark{background:var(--k);color:#fff}
+.dark .lead{color:#bbb}
+.days{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.day{background:#1d1d1d;border-radius:22px;padding:24px}
+.day h3{color:var(--y);margin-bottom:12px}
+.day li{margin:0 0 10px 18px;font-size:15px}
+.note{margin-top:20px;font-size:13px;color:#999}
+.about{display:grid;gap:30px;grid-template-columns:1.3fr 1fr;align-items:center}
+.tg{background:var(--y);border-radius:26px;padding:34px;text-align:center}
+.tg h3{font-size:24px;margin-bottom:8px}
+.tg .btn{background:var(--k);color:#fff;margin-top:16px}
+footer{padding:30px 0;text-align:center;font-size:14px;color:var(--g)}
+@media(max-width:760px){.nav ul{display:none}.about{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="#top"><span>TRAVEL 48H</span></a>
+    <ul>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#itineraries">Itineraries</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#about">About us</a></li>
+    </ul>
+    <a class="btn sm" href="#join">Join us</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>A whole city in <mark>48 hours</mark></h1>
+      <p>Ready-made weekend routes for young travellers: where to eat, what to see, where to go after dark and how much it costs. No hours of research.</p>
+      <a class="btn" href="#itineraries">See the routes →</a>
+    </div>
+  </div>
+
+  <section id="destinations">
+    <div class="wrap">
+      <h2>Destinations</h2>
+      <p class="lead">Three cities to start with. More are coming from our community.</p>
+      <div class="grid">
+        <a class="city c1" href="#itineraries"><b>St Petersburg</b><span>The perfect weekend route</span></a>
+        <a class="city c2" href="#itineraries"><b>Kazan</b><span>Neighbourhoods and local food</span></a>
+        <a class="city c3" href="#itineraries"><b>Nizhny Novgorod</b><span>From the Kremlin to after dark</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="itineraries" class="dark">
+    <div class="wrap">
+      <h2>Itineraries</h2>
+      <p class="lead">Every guide follows one format: two days, hour by hour, with addresses, maps and budget.</p>
+      <div class="grid">
+        <div class="card" style="color:var(--k)"><span class="tag">48H Guides</span><h3>48 Hours in St Petersburg</h3><p>The perfect weekend route.</p></div>
+        <div class="card" style="color:var(--k)"><span class="tag">48H Guides</span><h3>Kazan in 60 Seconds</h3><p>Your 48H itinerary in a short video.</p></div>
+        <div class="card" style="color:var(--k)"><span class="tag">48H Guides</span><h3>Complete 48H Nizhny Novgorod Route</h3><p>Save it: route plus map.</p></div>
+        <div class="card" style="color:var(--k)"><span class="tag">Hidden City</span><h3>Nizhny Novgorod After Dark</h3><p>Where to go after 10 PM.</p></div>
+        <div class="card" style="color:var(--k)"><span class="tag">Hidden City</span><h3>3 Kazan Neighbourhoods Worth Exploring</h3><p>Beyond the typical tourist route.</p></div>
+        <div class="card" style="color:var(--k)"><span class="tag">Eat &amp; Drink</span><h3>48H Food Map: Nizhny Novgorod</h3><p>Where locals actually eat.</p></div>
+      </div>
+
+      <h2 style="margin-top:60px">Sample route: <mark>Nizhny Novgorod</mark></h2>
+      <p class="lead">A preview of how an hour-by-hour guide looks.</p>
+      <div class="days">
+        <div class="day"><h3>Day 1 · Old city</h3><ul>
+          <li>10:00 — Nizhny Novgorod Kremlin and the city views</li>
+          <li>13:00 — Lunch on Bolshaya Pokrovskaya street</li>
+          <li>15:00 — Chkalov Stairs and the Volga embankment</li>
+          <li>20:00 — Evening walk and dinner in the centre</li>
+        </ul></div>
+        <div class="day"><h3>Day 2 · Strelka and beyond</h3><ul>
+          <li>10:00 — Strelka, where the Oka meets the Volga</li>
+          <li>12:00 — Alexander Nevsky Cathedral</li>
+          <li>14:00 — Coffee break and photo spots</li>
+          <li>16:00 — Last walk before the train home</li>
+        </ul></div>
+      </div>
+      <p class="note">Sample route for the project. Full guides with prices and maps are coming soon.</p>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <h2>Travel <mark>tips</mark></h2>
+      <p class="lead">Practical content to keep and use during a trip.</p>
+      <div class="grid">
+        <div class="card"><span class="tag">Travel Smarter</span><h3>What ₽10,000 gets you in Nizhny Novgorod</h3><p>A realistic weekend budget.</p></div>
+        <div class="card"><span class="tag">Travel Smarter</span><h3>Tourist trap or worth it?</h3><p>St Petersburg edition: what to skip.</p></div>
+        <div class="card"><span class="tag">Travel Smarter</span><h3>Before you go: 7 things about Kazan</h3><p>A quick checklist for your weekend.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff">
+    <div class="wrap about">
+      <div>
+        <h2>About <mark>us</mark></h2>
+        <p style="margin-bottom:14px">Travel 48H is a community for young people who want short trips but don't want to spend hours planning them.</p>
+        <p style="color:var(--g)">We create ready-made 48-hour itineraries with places to eat, things to see, nightlife, hidden spots, photo locations, transport tips and approximate budgets. Our readers add their own tips, so the routes keep getting better.</p>
+      </div>
+      <div class="tg" id="join">
+        <h3>Join our Telegram</h3>
+        <p>Maps, checklists and quick recommendations to use on the road.</p>
+        <a class="btn" href="https://t.me/ВСТАВЬТЕ_ССЫЛКУ_НА_КАНАЛ">Open Telegram →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Travel 48H community · Student project, HSE Nizhny Novgorod</div>
+</footer>
+
+</body>
+</html>
