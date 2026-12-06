@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel 48H — Your Weekend. Already Planned.</title>
+<meta name="description" content="Ready-to-go 48-hour city guides for young travellers: Nizhny Novgorod, Moscow, Kazan and Kaliningrad.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{--b:#1F5E9A;--o:#F26A2E;--c:#F4E4C9;--k:#141414}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--c);color:var(--k);line-height:1.55}
+a{color:inherit}
+h1,h2,h3,h4,.logo{font-family:"Playfair Display",Georgia,serif;font-weight:900}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:80px 0;scroll-margin-top:70px}
+header{position:sticky;top:10px;z-index:20;margin:10px 12px}
+.nav{position:relative;background:var(--c);border:2px solid var(--k);border-radius:999px;display:flex;align-items:center;justify-content:space-between;padding:8px 14px 8px 24px;max-width:1100px;margin:0 auto}
+.logo{text-decoration:none;font-size:22px}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{text-decoration:none;font-weight:700;font-size:14.5px}
+.nav ul a:hover{color:var(--o)}
+.navr{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--k);background:var(--c);color:var(--k);font-size:20px;line-height:1;cursor:pointer}
+.btn{display:inline-block;background:var(--o);color:#fff;font-weight:800;font-size:15px;font-family:inherit;text-decoration:none;padding:14px 28px;border-radius:999px;border:2px solid var(--k);cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{padding:8px 20px;font-size:14px}
+.btn.cream{background:var(--c);color:var(--k)}
+.hero{margin-top:-64px;padding:140px 0 90px;text-align:center;background:radial-gradient(circle at 100% 0,var(--o) 0 22%,transparent 22.5%),radial-gradient(circle at 0 100%,var(--o) 0 20%,transparent 20.5%),var(--b)}
+.torn{background:var(--c);clip-path:polygon(3% 20%,8% 12%,15% 16%,22% 8%,30% 13%,38% 6%,46% 12%,55% 5%,63% 11%,72% 6%,80% 13%,88% 8%,95% 16%,97% 30%,94% 42%,98% 55%,95% 68%,97% 82%,90% 90%,82% 85%,74% 93%,65% 88%,56% 95%,47% 89%,38% 94%,29% 88%,20% 93%,12% 86%,5% 90%,3% 76%,6% 62%,2% 48%,5% 34%);max-width:800px;margin:0 auto;padding:80px 56px}
+.eyebrow{font-family:"Playfair Display",serif;font-weight:900;font-size:18px;letter-spacing:.14em;color:var(--o);margin-bottom:10px}
+.torn h1{font-size:clamp(34px,6.4vw,68px);line-height:1.02}
+.torn p{margin:18px auto 28px;max-width:520px;font-weight:600}
+h2{font-size:clamp(32px,5vw,48px);line-height:1.05;margin-bottom:10px}
+.lead{max-width:620px;margin-bottom:34px;font-weight:500}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.blue{background:var(--b);color:#fff}
+.gcard{border:2px solid var(--k);border-radius:30px;padding:30px 26px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;color:#fff;min-height:290px}
+.gcard.k{background:var(--o)}.gcard.n{background:var(--b)}
+.gcard h3{font-size:clamp(28px,3.4vw,36px);line-height:1.05}
+.gcard p{font-weight:500;font-size:14.5px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--c);color:var(--k);font-size:11.5px;font-weight:800;padding:2px 11px;border-radius:999px}
+.tag{display:inline-block;background:var(--o);color:#fff;font-size:12px;font-weight:800;padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.cc{background:var(--c);color:var(--k);border:2px solid var(--k);border-radius:22px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+.cc.w{background:#fff}
+.cc h4{font-size:20px;margin-bottom:6px}
+.cc p{font-size:14.5px;margin-bottom:8px}
+.cc p b{display:block;color:var(--b);font-size:13px}
+.lnk{margin-top:auto;padding:0;background:none;border:0;font:inherit;font-weight:800;font-size:14px;color:var(--o);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.story{display:grid;gap:34px;grid-template-columns:1.25fr 1fr;align-items:start}
+.story p{margin-bottom:14px}
+.tg{background:var(--o);color:#fff;border:2px solid var(--k);border-radius:28px;padding:34px;text-align:center}
+.tg h3{font-size:28px;margin-bottom:8px}
+.tg .btn{margin-top:16px}
+.more{background:var(--b);color:#fff;text-align:center;padding:56px 20px}
+.more h3{font-size:clamp(24px,4vw,34px);margin-bottom:6px}
+.more .btn{margin-top:14px}
+footer{padding:28px 20px;text-align:center;font-size:14px}
+.modal{position:fixed;inset:0;background:rgba(20,20,20,.78);display:none;justify-content:center;overflow-y:auto;padding:16px;z-index:50}
+.modal.open{display:flex}
+.guide{background:var(--c);color:var(--k);border:2px solid var(--k);border-radius:30px;padding:36px 30px;max-width:960px;width:100%;margin:10px 0;position:relative;align-self:flex-start}
+.x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:2px solid var(--k);background:var(--o);color:#fff;font-size:22px;font-weight:800;cursor:pointer}
+.guide h3{font-size:clamp(32px,5vw,50px);line-height:1.05;padding-right:50px}
+.guide h3 small{display:block;font-family:Montserrat,sans-serif;font-size:15px;font-weight:700;color:var(--o);margin:8px 0 24px}
+.facts,.days,.lists{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-bottom:22px}
+.fact,.lst,.day{background:#fff;border-radius:20px;padding:20px}
+.fact b{color:var(--b)}
+.fact p,.stop p,.lst span{font-size:14.5px}
+.day h4,.lst h4{font-size:22px;margin-bottom:12px;color:var(--b)}
+.stop{margin-bottom:14px}
+.stop em{display:inline-block;background:var(--o);color:#fff;font-style:normal;font-size:12px;font-weight:800;padding:2px 12px;border-radius:999px;text-transform:uppercase}
+.stop b{display:block;margin:4px 0 2px}
+.lst ul{list-style:none}.lst li{margin-bottom:10px}.lst b{display:block}
+.tipsbox{background:var(--b);color:#fff;border-radius:20px;padding:20px 22px;margin-bottom:22px}
+.tipsbox h4{font-size:22px;margin-bottom:10px}
+.tipsbox li{margin:0 0 8px 18px;font-size:14.5px}
+.src{font-size:12.5px;opacity:.75}
+@media(max-width:900px){
+.burger{display:block}
+.nav .btn{display:none}
+.nav ul{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;gap:14px;background:var(--c);border:2px solid var(--k);border-radius:24px;padding:20px 24px}
+.nav ul.open{display:flex}
+.nav ul a{font-size:16px}
+.story{grid-template-columns:1fr}
+.torn{padding:64px 30px}.hero{padding-top:130px}
+.guide{padding:30px 18px}
+section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a class="logo" href="#top">TRAVEL 48H</a>
+    <ul id="menu">
+      <li><a href="#weekend-guides">Weekend Guides</a></li>
+      <li><a href="#city-inspiration">City Inspiration</a></li>
+      <li><a href="#plan-your-trip">Plan Your Trip</a></li>
+      <li><a href="#our-story">Our Story</a></li>
+    </ul>
+    <div class="navr">
+      <a class="btn sm" href="https://t.me/travel48H" target="_blank" rel="noopener">Join us</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="torn">
+        <div class="eyebrow">TRAVEL 48H</div>
+        <h1>Your Weekend.<br>Already Planned.</h1>
+        <p>Ready-to-go 48-hour city guides for young travellers. Discover the best places, local experiences, hidden spots and practical tips — all in one place.</p>
+        <a class="btn" href="#weekend-guides">Explore Weekend Guides →</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="weekend-guides">
+    <div class="wrap">
+      <h2>Weekend Guides</h2>
+      <p class="lead">Ready-made 48-hour city itineraries with places to visit, local food, evening plans and recommendations.</p>
+      <div class="grid" id="guidegrid"></div>
+    </div>
+  </section>
+
+  <section id="city-inspiration" class="blue">
+    <div class="wrap">
+      <h2>City Inspiration</h2>
+      <p class="lead">Photogenic locations and local experiences to inspire your next weekend.</p>
+      <div class="grid" id="inspgrid"></div>
+    </div>
+  </section>
+
+  <section id="plan-your-trip">
+    <div class="wrap">
+      <h2>Plan Your Trip</h2>
+      <p class="lead">Practical advice on getting there, getting around, the best time to go and where to stay.</p>
+      <div class="grid" id="plangrid"></div>
+    </div>
+  </section>
+
+  <section id="our-story" style="background:#fff">
+    <div class="wrap story">
+      <div>
+        <h2>Our Story</h2>
+        <p>We are students of HSE University in Nizhny Novgorod who love short city breaks. Planning them takes time, so we decided to build a project that does the research for you: Travel 48H.</p>
+        <p><b>The concept.</b> One city, 48 hours, one ready-made plan: what to see, what to eat and where to stay.</p>
+        <p><b>The mission.</b> To make weekend trips simple and inspiring for young travellers.</p>
+        <p><b>The team.</b> A group of HSE students from Nizhny Novgorod, building Travel 48H as a university project.</p>
+      </div>
+      <div class="tg">
+        <h3>Join our Telegram</h3>
+        <p>New routes, maps and checklists for your trip.</p>
+        <a class="btn cream" href="https://t.me/travel48H" target="_blank" rel="noopener">Open Telegram →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="more">
+  <h3>You can find the rest in our Telegram channel.</h3>
+  <a class="btn cream" href="https://t.me/travel48H" target="_blank" rel="noopener">t.me/travel48H →</a>
+</div>
+<footer>© 2026 Travel 48H · Student project, HSE Nizhny Novgorod · <a href="https://t.me/travel48H" target="_blank" rel="noopener">t.me/travel48H</a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+
+<script>
+const G={
+moscow:{name:"Moscow",sub:"Weekend guide: daily itineraries, food, views and travel tips",
+glance:["Moscow at a glance",[
+["Getting there","Moscow has three main airports: Sheremetyevo, Domodedovo and Vnukovo. The Aeroexpress train is a convenient way to reach the city centre; check the timetable in advance."],
+["When to visit","May to September is ideal for walking. In winter, Moscow is full of festive lights, markets and ice rinks, but you will need warm clothes."],
+["How long to stay","Two days are enough for a first look at the city centre and the main sights. Museums and parks can easily extend your trip to four days."],
+["What makes it famous","The Kremlin and Red Square, palace-like metro stations, large parks and modern districts. The metro connects the city, and the centre is easy to explore on foot."]]],
+days:[
+["Day 1: the heart of Moscow",[
+["Morning","Red Square","St Basil's Cathedral, the Spasskaya Tower and GUM with its beautiful galleries. Come in the morning for fewer crowds and better light for photos."],
+["Afternoon","Moscow Kremlin","Cathedral Square, historic cathedrals and the Ivan the Great Bell Tower. Visit the Armoury Chamber for its treasures; book tickets in advance."],
+["Evening","Zaryadye Park","The Floating Bridge over the Moskva River offers views of the Kremlin and churches. The city is beautifully lit in the evening."]]],
+["Day 2: the metro and VDNH",[
+["Morning","Metro stations","Komsomolskaya, Novoslobodskaya with its stained glass, and Ploshchad Revolyutsii with its sculptures. Rubbing the dog's nose is said to bring good luck."],
+["Afternoon","VDNH","A huge park with exhibition pavilions and the Friendship of Peoples fountain. Visit the Cosmos pavilion and the Cosmonautics and Aviation Centre."],
+["Evening","Sparrow Hills","A viewpoint overlooking Luzhniki Stadium and the city centre. The main building of Moscow State University is nearby."],
+["Extra time","If you have time","The Tretyakov Gallery, the Pushkin Museum and Gorky Park. Or visit Kolomenskoye with its historic Church of the Ascension."]]]],
+lists:[
+["What to try",[["Borscht","Beetroot soup with sour cream. Try it with pampushki (small buns) or rye bread."],["Pelmeni","Classic homemade dumplings served with sour cream, vinegar or broth."],["Blini","Thin pancakes with caviar, sour cream, jam or meat."],["Olivier salad","It is said to have originated in a Moscow restaurant in the 19th century."],["Kalach","A traditional Moscow bread roll, often baked alongside small crunchy bread rings called sushki."],["Pirozhki and tea","Small pies filled with cabbage, potatoes or berries. Enjoy them with hot tea."]]],
+["Photo spots",[["St Basil's Cathedral","Colourful domes against the backdrop of Red Square."],["Floating Bridge","Views of the Kremlin and river from the bridge in Zaryadye Park."],["Sparrow Hills","Panoramic views of the city and Luzhniki Stadium."],["Friendship of Peoples fountain","Golden figures at VDNH. Especially beautiful when lit up at night."],["Moscow City","Skyscrapers and the Zhivopisny Bridge. Best at sunset."],["Komsomolskaya station","Bright ceiling lights and mosaics at the Circle Line station."]]],
+["Time to unwind",[["Gorky Park","Riverside walks in summer and an ice rink in winter."],["Tretyakov Gallery","A vast collection of Russian art. Book tickets in advance."],["Pushkin Museum","Art from around the world in a grand building in the city centre."],["Kolomenskoye","A historic estate by the river and the Church of the Ascension."]]],
+["Souvenirs and where to stay",[["Souvenirs","Matryoshka dolls, Pavlovo Posad scarves, Khokhloma and Gzhel crafts, sweets and tea featuring views of the Kremlin."],["Getting around","The metro, Moscow Central Circle (MCC) and Moscow Central Diameters (MCD) connect the city quickly. Walk around the centre and take a taxi in the evening if needed."],["Where to stay","Kitay-Gorod and Tverskaya are close to Red Square, Arbat is great for evening walks, and Zamoskvorechye is ideal for a quieter stay."]]]],
+src:"Check opening hours, prices and timetables before your trip.",
+tips:["The metro is an attraction in its own right. Paying by card or through an app is easiest. Wear comfortable shoes: you will be walking a lot.","You need a ticket to enter the Kremlin. Check closing days and opening hours in advance, and bring your passport or another form of ID.","The metro gets crowded at rush hour. Visit the most beautiful stations in the morning or after 9 pm.","Raining? The Tretyakov Gallery, the Pushkin Museum and the beautiful metro stations are great in any weather."]},
+nizhny:{name:"Nizhny Novgorod",sub:"Weekend guide: daily itineraries, food, views and travel tips",
+glance:["Nizhny at a glance",[
+["Getting there","The high-speed train from Moscow takes about 4 hours and arrives at Moskovsky railway station. You can also fly to Strigino Airport, take a bus or drive."],
+["When to visit","May to September is best. May, early June and September bring milder weather and fewer tourists. Winter is cold, but great for photos and cosy cafes."],
+["How long to stay","Two days are enough for a first visit: the Kremlin, Chkalov Staircase, Pokrovka, Strelka and Rozhdestvenskaya Street."],
+["What makes it famous","Where the Oka and Volga meet: historic merchant streets, river views, sunsets and Volga cuisine."]]],
+days:[
+["Day 1: the historic centre",[
+["Morning","Nizhny Novgorod Kremlin and Minin and Pozharsky Square","The city's main landmark. Walk around the grounds, see the towers and head to the viewpoints overlooking the Volga and Oka."],
+["Afternoon","Chkalov Staircase and Upper Volga Embankment","The staircase connects the upper city with the Lower Volga Embankment. Start at the top, then stroll along the waterfront for beautiful Volga views."],
+["Evening","Bolshaya Pokrovskaya Street","The main pedestrian street: historic houses, cafes, street musicians, theatres and souvenirs. A great spot for dinner."]]],
+["Day 2: Strelka and merchant heritage",[
+["Morning","Strelka and Alexander Nevsky Cathedral","This is where the Oka flows into the Volga. Enjoy the river views, a waterfront walk and photos with the towering cathedral."],
+["Afternoon","Nizhny Novgorod Fair and Rozhdestvenskaya Street","The Fair recalls the days when Nizhny was Russia's trading hub. Rozhdestvenskaya Street has old merchant houses, cafes and bars."],
+["Evening","Cable car to Bor or Lower Volga Embankment","Take a short trip above the Volga for a different view of the city, or enjoy a peaceful waterfront walk at sunset."]]]],
+lists:[
+["What to try",[["Volga fish","Try pike-perch, pike, sterlet or other local river fish dishes."],["Ukha","Traditional fish soup, especially good in Russian restaurants."],["Pelmeni and pies","With meat, fish, mushrooms or potatoes."],["Gorodets gingerbread","The region's most recognisable sweet souvenir: enjoy it yourself or take it home as a gift."],["Where to eat","Cafes on Bolshaya Pokrovskaya and Rozhdestvenskaya streets or near Moskovsky station. In 2GIS, try the “Nizhny Street Food” and “I Just Want to Eat” collections: from canteens to noodle shops."]]],
+["Photo spots",[["Top of the Chkalov Staircase","The classic city shot: the staircase and the Volga."],["Strelka at sunset","The Oka and Volga meet, with Alexander Nevsky Cathedral in the background."],["Nativity Church","The ornate Stroganov Church is the most photogenic spot on the historic street."],["Upper Volga Embankment","Beautiful Volga views, especially in summer and at sunset."],["Cable car","The city and the Volga from above."],["Street art","2GIS has a collection called “From Big Brother to the Cheshire Cat”. Look for works around the city centre."]]],
+["Evenings and rainy days",[["An evening on Pokrovka and Rozhdestvenskaya","Cafes, bars, street musicians and leisurely walks."],["Museums on the Upper Volga Embankment","Try the 2GIS collection “Museums and the Best Volga Views”. Pop inside to warm up and explore."],["Contemporary art","Explore the 2GIS collection “Contemporary Art and Gastronomy: A Walk through the Centre”."],["Sotsgorod","Explore Soviet architecture if you fancy something a little different."]]],
+["Souvenirs and where to stay",[["Souvenirs","Khokhloma, Gorodets painted crafts, Semyonov matryoshka dolls, Kazakovo filigree, gingerbread and tea."],["Where to shop","Bolshaya Pokrovskaya Street, the Kremlin area and the embankments. Visit traditional craft shops for authentic gifts."],["Shopping centres","Fantastika on Rodionova Street, Nebo and TsUM near Moskovsky railway station."],["Where to stay","In the centre: Nikola House (100 m from Pokrovka and the Kremlin) and Serebryany Klyuch (near the Kremlin). Book ahead."]]]],
+src:"Sources: Trip.com, Tonkosti, 2GIS. Check opening hours and prices before your trip.",
+tips:["Go downhill: start at the Kremlin and walk down to the Volga. It is easier, and the views are even better.","The Kremlin wall is about 2 km long, with an elevation difference of 82 m. Wear comfortable shoes.","Short on time? Prioritise Strelka and Rozhdestvenskaya Street: the most atmospheric stops on day two.","Check opening hours in 2GIS or Yandex Maps before heading out: museum schedules can change."]},
+kazan:{name:"Kazan",len:"2–3 days",sub:"Weekend guide: daily itineraries, Tatar cuisine, views and travel tips",
+glance:["Kazan at a glance",[
+["Getting there","The airport is 26 km from the centre. The Kazan-Airport commuter train takes about 28 minutes. If arriving by train, choose Kazan-1 station: it is closer to the Kremlin."],
+["When to visit","May to September is warm and ideal for walking. July is the warmest month, at around 20 °C. Winter is beautiful, but you will need very warm clothes."],
+["How long to stay","Two or three days are enough for a first visit."],
+["What makes it famous","Tatar and Russian cultures meet here: mosques and cathedrals, historic neighbourhoods and modern spaces. Everything is easy to explore on foot."]]],
+days:[
+["Day 1: the heart of Kazan",[
+["Morning","Kazan Kremlin","A UNESCO World Heritage Site. Inside, the Kul Sharif Mosque features gold, stained glass and a huge chandelier. Nearby are the leaning Soyembika Tower and the 16th-century Annunciation Cathedral."],
+["Afternoon","Bauman Street","Leave the Kremlin through the Spasskaya Tower to reach Kazan's pedestrian street, its own version of the Arbat. Find the Kazan Cat: rubbing its nose is said to bring good luck."],
+["Evening","Epiphany Cathedral Bell Tower","Fyodor Chaliapin sang here in his youth. Nearby are souvenir shops, cafes and street musicians."]]],
+["Day 2: Tatar Kazan",[
+["Morning","Old Tatar Quarter","The soul of Tatar Kazan: quiet streets, Baroque-style houses and old stone mosques."],
+["Afternoon","Tugan Avylym (“My Native Village”)","A recreated Tatar village with souvenirs, traditional cuisine and a monument to echpochmak."],
+["Evening","Kazan Family Centre (“The Cauldron”)","A 36-metre-high cauldron on the Kazanka River. The city's name is linked to the word kazan, meaning cauldron. Legend says a kiss on the observation deck brings a long marriage."],
+["If you have time","Love museums?","Visit the National Museum of Tatarstan or the Museum of Socialist Life, set in a former communal flat and showcasing the USSR from the 1960s to the 1980s."]]]],
+lists:[
+["What to try",[["Echpochmak","A triangular pastry with a filling."],["Kystybyi","A flatbread filled with potato."],["Chak-chak","A sweet treat made from dough and honey. The best-known Tatar souvenir."],["Zur belish","A large, hearty pie."],["Peremyach and gubadiya","Peremyach is a fried meat pastry. Gubadiya is a round, enclosed pie with layers of filling."],["Local tea","Enjoy a cup with traditional pastries."]]],
+["Photo spots",[["The Kremlin and Kul Sharif","White stone walls and a mosque with gold details and stained glass."],["Soyembika Tower","Its spire leans almost 2 metres, giving it the nickname of the leaning tower."],["Palace of Farmers","Kazan's “Colosseum”, with a huge metal tree on its facade. Especially beautiful when lit up at night."],["Kazan Family Centre","The cauldron on the Kazanka River, with a view of the Kremlin."],["Temple of All Religions","An artwork combining elements of a church, mosque, synagogue and pagoda. No religious services are held here."],["The Kazan Cat","A statue on Bauman Street. Rub its nose for good luck."]]],
+["Time to unwind",[["Black Lake Park","One of the oldest parks in the centre. A wooden terrace in summer and an ice rink in winter."],["Riviera Water Park","One of Russia's largest indoor water parks: over 50 slides and attractions, a wave pool and a spa."],["Kazan Zoo and Botanical Garden","The historic section and the newer Zambezi River zone with giraffes, hippos and white lions."],["Lake Kaban","Enjoy a peaceful walk along the waterfront."]]],
+["Souvenirs and where to stay",[["Souvenirs","Chak-chak, traditional tubeteika and kalfak hats, embroidery, leather mosaic boots (ichigi) and tableware with Tatar patterns."],["Shopping centres","Mega, Koltso, Tandem and GUM on Bauman Street."],["Where to stay","Markov on Bauman Street (in a former merchant's house), Amati Kazan (a 15-minute walk from the Kremlin) and Innjoy in the centre."],["Mini Tatar phrasebook","рәхмәт: thank you. зинһар: please. сау булыгыз: goodbye. бу күпме тора?: how much does it cost?"]]]],
+src:"Sources: Trip.com, Tonkosti, 2GIS. Check opening hours and prices before your trip.",
+tips:["Learn three words: “рәхмәт” (thank you), “исәнмесез” (hello) and “зинһар” (please).","Kul Sharif is both an active mosque and a museum of Islamic culture. Check opening hours in advance.","Raining? The National Museum, the Museum of Socialist Life and the water park are great in any weather."]},
+kaliningrad:{name:"Kaliningrad",len:"2 days",sub:"Weekend guide: daily routes, food, sea, amber and travel tips",
+glance:["Kaliningrad in a minute",[
+["How to get there","Khrabrovo Airport is about 25 km from the centre. Take a taxi or bus; check timetables and fares in advance."],
+["When to go","June to September is warm, with open beaches and coastal walks. Winter is cosy in town, but damp and windy by the sea."],
+["How many days","Two days cover the city and coast. If you have a third, spend it exploring the Curonian Spit at a relaxed pace."],
+["What it is known for","Formerly Konigsberg: a Gothic cathedral, city gates and forts meet the modern city. Nearby are the Baltic Sea and the world's largest amber deposit."]]],
+days:[
+["Day 1: Konigsberg",[
+["AM","Kant Island","The 14th-century cathedral stands here, with philosopher Immanuel Kant's grave by its wall. Inside are a museum and an organ; outside are quiet paths."],
+["Day","Fishing Village","German-style quarter on the Pregolya River: cosy restaurants, shops and a lighthouse. The Museum of the World Ocean is nearby."],
+["PM","King's Gate","A 19th-century city gate with statues of rulers. Explore the museum inside and enjoy an evening walk nearby."]]],
+["Day 2: the coast",[
+["AM","Zelenogradsk","A Baltic resort about an hour by train from South Station. Stroll along Kurortny Avenue, visit the beach and meet the town's famous cats."],
+["Day","Curonian Spit","A UNESCO-listed national park: a narrow strip between sea and lagoon. See the curved pines of the Dancing Forest and Efa Dune overlooking the water."],
+["PM","Baltic sunset","Return to the sea for sunset on the beach, then enjoy a fish dinner at a coastal cafe."],
+["If time","If you have time","Svetlogorsk: a leafy resort with a promenade and water tower. Or visit the Amber Museum in Kaliningrad's Dohna Tower."]]]],
+lists:[
+["What to try",[["Konigsberger Klopse","Meatballs in a creamy sauce with capers."],["Marzipan","An almond sweet long associated with Konigsberg."],["Smoked fish","Eel, Baltic herring and salmon, smoked locally on the coast."],["Pork knuckle and sausages","German classics and local beer in beer halls."],["Pregolya fish","Fresh catches in Fishing Village restaurants."],["Coffee and pastries","German-style strudel and cakes, perfect after a walk."]]],
+["Photo spots",[["Konigsberg Cathedral","Gothic walls and red brick on Kant Island."],["King's Gate","Statues of rulers on the facade, beautifully lit at night."],["Fishing Village","Lighthouse, bridges and half-timbering by the Pregolya, especially at night."],["Dancing Forest","Pines with oddly curved trunks on the Curonian Spit."],["Efa Dune","A dune overlooking the lagoon and the quiet forest around it."],["Svetlogorsk","Water tower and seaside promenade."]]],
+["Time to unwind",[["Museum of the World Ocean","On the Pregolya waterfront: the research ship Vityaz, a submarine and aquariums."],["Amber Museum","In Dohna Tower by Lower Lake: jewellery and amber with ancient inclusions."],["Kaliningrad Zoo","One of Russia's oldest zoos, in a leafy part of the city."],["Lower Lake","A peaceful waterfront walk with views of Dohna Tower."]]],
+["Souvenirs and where to stay",[["Souvenirs","Amber jewellery and gifts, marzipan, smoked fish, postcards and magnets with Konigsberg views."],["Getting around","Walk or use public transport in town. Trains to the coast leave from South Station. A car is best for the spit."],["Where to stay","City centre or Kant Island for a first visit, Fishing Village for evening walks, Lower Lake for peace and quiet."]]]],
+src:"Check opening hours, prices and timetables before travelling.",
+tips:["Pack a windbreaker even in summer: the coast is almost always windy. Comfortable shoes are useful too.","The cathedral hosts organ concerts. Check the programme and opening hours in advance.","The Curonian Spit is easiest by car or on a tour. Park admission is paid; stay on the designated paths.","Rain? The Museum of the World Ocean, Amber Museum and cathedral are good in any weather."]}
+};
+const ORDER=["nizhny","moscow","kazan","kaliningrad"];
+const DESC={
+nizhny:"Where the Oka and Volga meet: historic merchant streets, river views, sunsets and Volga cuisine.",
+moscow:"The Kremlin and Red Square, palace-like metro stations, large parks and modern districts.",
+kazan:"Tatar and Russian cultures meet here: mosques and cathedrals, historic neighbourhoods and modern spaces.",
+kaliningrad:"Formerly Konigsberg: a Gothic cathedral and city gates, with the Baltic Sea and amber nearby."};
+const li=a=>a.map(([h,t])=>`<li><b>${h}</b><span>${t}</span></li>`).join("");
+const find=(g,n)=>g.lists.flatMap(l=>l[1]).find(x=>x[0]===n);
+const guideHTML=g=>`<article class="guide"><button class="x" aria-label="Close guide">×</button><h3>${g.name}<small>${g.sub}</small></h3>
+<h4 style="font-size:26px;margin-bottom:12px">${g.glance[0]}</h4>
+<div class="facts">${g.glance[1].map(([h,t])=>`<div class="fact"><b>${h}</b><p>${t}</p></div>`).join("")}</div>
+<div class="days">${g.days.map(([h,it])=>`<div class="day"><h4>${h}</h4>${it.map(([w,n,t])=>`<div class="stop"><em>${w}</em><b>${n}</b><p>${t}</p></div>`).join("")}</div>`).join("")}</div>
+<div class="lists">${g.lists.map(([h,a])=>`<div class="lst"><h4>${h}</h4><ul>${li(a)}</ul></div>`).join("")}</div>
+<div class="tipsbox"><h4>Travel tips</h4><ul>${g.tips.map(t=>`<li>${t}</li>`).join("")}</ul></div>
+<p class="src">${g.src}</p>
+<p style="margin-top:14px;font-weight:700">Enjoyed the guide? Save it and share it with your travel companion. Find more routes on <a href="https://t.me/travel48H" target="_blank" rel="noopener" style="color:var(--o)">our Telegram channel</a>.</p></article>`;
+const $=id=>document.getElementById(id);
+$("guidegrid").innerHTML=ORDER.map((id,i)=>{const g=G[id];return `<div class="gcard ${i%2?"n":"k"}"><h3>${g.name}</h3><p>${DESC[id]}</p><div class="chips"><span>${g.len||"2 days"}</span><span>Food</span><span>Photo spots</span><span>Where to stay</span></div><button class="btn cream" data-guide="${id}">View guide</button></div>`}).join("");
+$("inspgrid").innerHTML=ORDER.flatMap(id=>G[id].lists[1][1].slice(0,3).map(([h,t])=>`<div class="cc"><span class="tag">${G[id].name}</span><h4>${h}</h4><p>${t}</p><button class="lnk" data-guide="${id}">See in the guide →</button></div>`)).join("");
+$("plangrid").innerHTML=ORDER.map(id=>{const g=G[id],f=g.glance[1],r=(h,t)=>t?`<p><b>${h}</b>${t}</p>`:"";
+return `<div class="cc w"><span class="tag">${g.name}</span>${r("Getting there",f[0][1])}${r("When to visit",f[1][1])}${r("Getting around",(find(g,"Getting around")||[])[1])}${r("Where to stay",(find(g,"Where to stay")||[])[1])}${r("Travel tip",g.tips[0])}<button class="lnk" data-guide="${id}">Open the full guide →</button></div>`}).join("");
+const modal=$("modal");
+const openG=id=>{modal.innerHTML=guideHTML(G[id]);modal.classList.add("open");modal.scrollTop=0;document.body.style.overflow="hidden"};
+const closeG=()=>{modal.classList.remove("open");document.body.style.overflow=""};
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-guide]");
+  if(t){e.preventDefault();openG(t.dataset.guide);return}
+  if(e.target===modal||e.target.classList.contains("x"))closeG();
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeG();menu.classList.remove("open")}});
+const menu=$("menu"),burger=$("burger");
+burger.addEventListener("click",()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.textContent=o?"×":"☰"});
+menu.addEventListener("click",e=>{if(e.target.tagName==="A"){menu.classList.remove("open");burger.setAttribute("aria-expanded",false);burger.textContent="☰"}});
+</script>
+</body>
+</html>
