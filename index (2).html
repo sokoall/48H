@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel 48H: city guides for a weekend trip</title>
+<meta name="description" content="Ready-made 48-hour city itineraries for young travelers in Russia. Download free PDF guides for Nizhny Novgorod and Kazan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1d5b98; --blue-deep:#164a7c; --orange:#f26a2e; --cream:#f6e8cf; --paper:#fbf3e4; --ink:#15120f;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --torn:polygon(0% 28%,4% 22%,9% 25%,14% 18%,20% 21%,26% 12%,33% 15%,40% 8%,47% 11%,54% 5%,61% 9%,68% 4%,75% 10%,82% 6%,88% 13%,94% 10%,97% 20%,100% 26%,96% 34%,99% 42%,95% 50%,98% 58%,94% 66%,97% 74%,92% 82%,86% 88%,80% 93%,74% 90%,67% 96%,60% 92%,53% 97%,46% 93%,39% 98%,32% 93%,26% 96%,19% 90%,13% 94%,8% 86%,3% 80%,6% 72%,1% 64%,5% 56%,0% 48%,4% 40%,1% 34%);
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.grain::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.16;mix-blend-mode:multiply;pointer-events:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(251,243,228,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-family:var(--serif);font-weight:900;font-size:1.45rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:26px;height:26px}
+.links{display:flex;align-items:center;gap:26px;font-weight:500}
+.links a{text-decoration:none}
+.links a:not(.btn):hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--orange)}
+.btn{display:inline-block;font-family:var(--sans);font-weight:700;font-size:1rem;text-decoration:none;padding:13px 24px;border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--cream);transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--orange)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--cream)}
+.btn.orange{background:var(--orange);color:var(--ink)}
+.btn.sm{padding:9px 18px;font-size:.95rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--blue);padding:84px 0 120px;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.22;mix-blend-mode:multiply;z-index:-1}
+.sun{position:absolute;border-radius:50%;background:var(--orange);z-index:-1}
+.sun.a{width:520px;height:520px;right:-170px;top:-210px}
+.sun.b{width:420px;height:420px;left:-150px;bottom:-190px}
+.paper{position:relative;max-width:900px;margin:0 auto;padding:110px 70px 120px;background:var(--cream);clip-path:var(--torn);text-align:center}
+.paper::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.18;mix-blend-mode:multiply;pointer-events:none}
+.hero h1{font-family:var(--serif);font-weight:900;line-height:.92;letter-spacing:-.01em}
+.hero h1 .t{display:block;font-size:clamp(3.4rem,10.5vw,7.6rem)}
+.hero h1 .n{display:block;font-size:clamp(4.6rem,14vw,10.4rem)}
+.hero p.lead{max-width:520px;margin:22px auto 30px;font-size:1.15rem}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.plane{position:absolute;right:11%;top:19%;width:min(90px,12vw);z-index:2;animation:fly 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fly{from{transform:translate(-260px,150px) rotate(-18deg);opacity:0}to{transform:none;opacity:1}}
+.doodle{position:absolute;z-index:-1;pointer-events:none}
+.spark{right:7%;top:62%;width:44px}
+.heart{right:20%;bottom:42px;width:70px}
+.waves{left:5%;bottom:60px;width:170px}
+.rays{left:7%;top:90px;width:90px}
+
+/* sections */
+section{padding:96px 0}
+h2{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin-bottom:14px;max-width:16ch}
+.sub{max-width:52ch;font-size:1.12rem;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--cream);border:2px solid var(--ink);border-radius:22px;padding:34px 30px 30px;box-shadow:8px 8px 0 var(--ink);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--orange)}
+.card .pill{align-self:flex-start;background:var(--blue);color:var(--cream);font-weight:700;font-size:.9rem;padding:5px 14px;border-radius:999px;margin-bottom:18px}
+.card h3{font-family:var(--serif);font-weight:900;font-size:2.15rem;line-height:1.05;margin-bottom:10px}
+.card p{margin-bottom:18px}
+.card ul{list-style:none;margin-bottom:26px;display:grid;gap:9px}
+.card li{padding-left:28px;position:relative;font-weight:500}
+.card li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;background:var(--orange);border-radius:50%;box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px var(--orange)}
+.card .btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.meta{font-size:.92rem;opacity:.75;margin-bottom:20px}
+.card.tg{background:var(--blue);color:var(--cream);border-style:dashed;border-color:var(--cream);box-shadow:8px 8px 0 var(--orange)}
+.card.tg:hover{box-shadow:12px 12px 0 var(--ink)}
+.card.tg .btn{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.card.tg h3{font-size:2rem}
+
+/* pillars */
+.pillars{background:var(--blue);color:var(--cream);position:relative;overflow:hidden;isolation:isolate}
+.pillars::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.2;mix-blend-mode:multiply;z-index:-1}
+.pillars .sub{color:var(--cream)}
+.four{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:2px solid var(--cream);border-radius:22px;overflow:hidden}
+.four div{padding:34px 34px 30px}
+.four div:nth-child(1),.four div:nth-child(2){border-bottom:2px solid var(--cream)}
+.four div:nth-child(odd){border-right:2px solid var(--cream)}
+.four h3{font-family:var(--serif);font-weight:900;font-size:1.8rem;margin-bottom:8px}
+.four svg{width:44px;height:44px;margin-bottom:14px}
+
+/* join */
+.join{position:relative;overflow:hidden;background:var(--orange);padding:90px 0;text-align:center;isolation:isolate}
+.join::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.18;mix-blend-mode:multiply;z-index:-1}
+.join h2{margin:0 auto 16px;max-width:18ch}
+.join p{max-width:46ch;margin:0 auto 30px;font-size:1.12rem}
+
+footer{background:var(--ink);color:var(--cream);padding:38px 0;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer p{max-width:62ch;opacity:.85}
+
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .paper{padding:100px 34px 110px}
+  .plane{right:8%;top:15%}
+  .links a:not(.btn){display:none}
+  .four{grid-template-columns:1fr}
+  .four div{border-right:0!important;border-bottom:2px solid var(--cream)}
+  .four div:last-child{border-bottom:0}
+  section{padding:72px 0}
+  .waves,.rays{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Travel 48H, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#15120f" d="M62 8 4 31l17 7 5 18 8-11 14 10z M26 36l24-20-18 24z"/></svg>
+      Travel 48H
+    </a>
+    <div class="links">
+      <a href="#guides">Guides</a>
+      <a href="#inside">What we cover</a>
+      <a class="btn sm orange" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <span class="sun a"></span><span class="sun b"></span>
+  <svg class="doodle rays" viewBox="0 0 90 90" fill="none" stroke="#15120f" stroke-width="6" stroke-linecap="round" aria-hidden="true"><path d="M44 4l12 34M18 22l24 24M4 62l36 4"/></svg>
+  <svg class="doodle waves" viewBox="0 0 170 80" fill="none" stroke="#f6e8cf" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M4 14c20-14 28 12 48 0s28 12 48 0 28 12 48 0M4 40c20-14 28 12 48 0s28 12 48 0 28 12 48 0M4 66c20-14 28 12 48 0s28 12 48 0 28 12 48 0"/></svg>
+  <svg class="doodle spark" viewBox="0 0 44 44" aria-hidden="true"><path fill="#15120f" d="M22 0c2 14 8 20 22 22-14 2-20 8-22 22-2-14-8-20-22-22C14 20 20 14 22 0z"/></svg>
+  <svg class="doodle heart" viewBox="0 0 70 70" fill="none" stroke="#15120f" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M35 62C8 42 4 24 16 14c8-6 16-2 19 6 3-8 11-12 19-6 12 10 8 28-19 48z"/></svg>
+
+  <div class="wrap">
+    <div class="paper">
+      <svg class="plane" viewBox="0 0 64 64" aria-hidden="true"><path fill="#15120f" d="M62 8 4 31l17 7 5 18 8-11 14 10z"/></svg>
+      <h1><span class="t">TRAVEL</span><span class="n">48H</span></h1>
+      <p class="lead">Ready-made 48-hour city itineraries for young travelers in Russia. Where to go, what to eat, and where to take the photo.</p>
+      <div class="cta">
+        <a class="btn" href="#guides">Browse city guides</a>
+        <a class="btn alt" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Join our Telegram</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="guides">
+  <div class="wrap">
+    <h2>Download a city guide</h2>
+    <p class="sub">Each guide is a short PDF made for your phone. Save it before you leave and it works without internet.</p>
+    <div class="grid">
+
+      <article class="card">
+        <span class="pill">Volga region</span>
+        <h3>Nizhny Novgorod</h3>
+        <p>Volga views, merchant streets, and a Kremlin you can walk around.</p>
+        <ul>
+          <li>Two-day route, hour by hour</li>
+          <li>Local food worth trying</li>
+          <li>Photo spots and rainy-day ideas</li>
+        </ul>
+        <p class="meta">8 pages. PDF. Written in Russian.</p>
+        <div class="btns">
+          <a class="btn sm" href="guides/nizhny-novgorod-48h.pdf" download>Download PDF</a>
+          <a class="btn sm alt" href="guides/nizhny-novgorod-48h.pdf" target="_blank" rel="noopener">Open in browser</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="pill">Tatarstan</span>
+        <h3>Kazan</h3>
+        <p>Tatar and Russian culture side by side, from the Kremlin to the old Tatar quarter.</p>
+        <ul>
+          <li>Two-day route, hour by hour</li>
+          <li>Tatar dishes and where to find them</li>
+          <li>Photo spots and a few Tatar words</li>
+        </ul>
+        <p class="meta">8 pages. PDF. Written in Russian.</p>
+        <div class="btns">
+          <a class="btn sm" href="guides/kazan-48h.pdf" download>Download PDF</a>
+          <a class="btn sm alt" href="guides/kazan-48h.pdf" target="_blank" rel="noopener">Open in browser</a>
+        </div>
+      </article>
+
+      <article class="card tg">
+        <span class="pill" style="background:var(--orange);color:var(--ink)">More cities</span>
+        <h3>Looking for another city?</h3>
+        <p>More guides live in our Telegram channel. New ones land there first.</p>
+        <div class="btns">
+          <a class="btn sm" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Open Telegram</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="pillars" id="inside">
+  <div class="wrap">
+    <h2>What we cover</h2>
+    <p class="sub">Four things we publish for every city, so you can plan a weekend in minutes.</p>
+    <div class="four">
+      <div>
+        <svg viewBox="0 0 44 44" fill="none" stroke="#f6e8cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="22" cy="22" r="17"/><path d="M22 11v11l8 5"/></svg>
+        <h3>48H guides</h3>
+        <p>A full two-day route split into morning, afternoon, and evening.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 44 44" fill="none" stroke="#f6e8cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 40S7 28 7 17a15 15 0 0130 0c0 11-15 23-15 23z"/><circle cx="22" cy="17" r="5"/></svg>
+        <h3>Hidden city</h3>
+        <p>Quieter corners and small details most visitors walk past.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 44 44" fill="none" stroke="#f6e8cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5v14M10 5v10a4 4 0 008 0V5M14 19v20M32 39V5c-5 3-7 9-7 15h7"/></svg>
+        <h3>Eat and drink</h3>
+        <p>Local dishes to try and the streets where to look for them.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 44 44" fill="none" stroke="#f6e8cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="12" width="28" height="24" rx="4"/><path d="M16 12V8h12v4M8 22h28"/></svg>
+        <h3>Travel smarter</h3>
+        <p>When to go, how to get there, and where to stay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="join">
+  <div class="wrap">
+    <h2>New guides land in Telegram first</h2>
+    <p>Join the channel to get every new city plan, plus short tips for planning a trip.</p>
+    <a class="btn" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Join the channel</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong style="font-family:var(--serif);font-size:1.3rem">Travel 48H</strong>
+    <p>Information comes from Trip.com, Tonkosti and 2GIS. Check opening hours and prices before you go.</p>
+  </div>
+</footer>
+
+</body>
+</html>
